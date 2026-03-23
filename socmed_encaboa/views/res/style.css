@@ -1,0 +1,194 @@
+body{
+    background-image: url(tuli.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.input-form{
+    background-color:#ffc2d9;
+    padding:1.5em;
+    width: 30%;
+    margin: 2em auto;
+    border-radius: 10px;
+    box-shadow: 10px 20px 10px 0px #000000;
+}
+
+input{
+    display: block;
+    width: 95%;
+    margin: .5em auto;
+    margin-top: 0em;
+    padding: .5em .2em;
+}
+
+label{
+    font-size: .8em;
+    font-family: 'Calibri';
+    color:#b03060;
+}
+
+input[type='submit']{
+    width: 100%;
+    background-color: #ff8fab;
+    color:#ffffff;
+    border: none;
+}
+
+input[type='submit']:hover{
+    background-color:#e75480;
+}
+
+.navbar{
+    width: 100%;
+}
+.left-link{
+    display: inline-block;
+    width: 60%;
+    margin-left:10%;
+}
+
+.left-link li{
+    display: inline-block;
+    padding: 1em .5em;
+}
+
+.left-link a{
+    text-decoration:  none;
+    color:#1b4332;
+    font-family: 'Calibri';
+    padding: 1em .5em;
+}
+
+.left-link a:hover{
+    background-color: #b7e4c7;
+}
+
+.left-link a:active{
+    background-color: #74c69d;
+}
+#logo{
+    background-image: url(logo.png);
+    background-size: 75%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.title{
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #b03060;
+}
+
+.alert{
+    color: #ff4d6d;
+    text-align: center;
+}
+
+.container{
+    color: #ffffff;
+    text-align: center;
+    background-color: #ff8fab;
+    min-height: 40vh;
+    position: relative;
+    width: 80%;
+    margin: 1em auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px 0px #000020;
+}
+
+.banner{
+    background-image: url(2.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 20vh;
+}
+
+.pro-pic{
+    background-image: url(4.jpg);
+    width: 20vh;
+    height: 20vh;
+    position: absolute;
+    top: 10vh;
+    left: 10vh;
+    background-color: #fff0f6;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px 0px #00002255;
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.banner-name{
+    font-size: 2em;
+    color: #ffffff;
+    position: absolute;
+    top: 15vh;
+    left: 35vh;
+}
+
+.post-container{
+    width: 80%;
+    margin: 2em auto;
+    margin-top: 10vh;
+}
+
+#post-form{
+    width: 80%;
+    margin:0px auto;
+}
+
+#post-text{
+    width: 100%;
+    display: block;
+    margin: .5em auto;
+    box-sizing: border-box;
+    resize: none;
+    border-radius: 15px;
+    padding: 2em;
+    height: 6em;
+    background-color:#fff0f6;
+}
+.right-link{
+    display: inline-block;
+    width: 20%;
+    margin-left:auto;
+}
+
+.right-link li{
+    display: inline-block;
+    padding: 1em .5em;
+}
+
+.right-link a{
+    text-decoration:  none;
+    color:#1b4332;
+    font-family: 'Calibri';
+    padding: 1em .5em;
+}
+
+.right-link a:hover{
+    background-color: #b7e4c7;
+}
+
+.right-link a:active{
+    background-color: #74c69d;
+}
+.post{
+    width: 60%;
+    margin: 1em auto;
+    background-color: #ecfdf5;
+    padding: 1em;
+    border: solid .5px #002255;
+    border-radius: 15px;
+    box-shadow:2px 2px 5px 0px #00002255;
+    color: black;
+}
+.account-name{
+    font-weight: bold;
+}
+.post-text{
+    padding: 1em;
+}
